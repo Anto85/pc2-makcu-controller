@@ -1,0 +1,76 @@
+{
+  "R301": [
+    {"dx": 0, "dy": 2, "delay_ms": 85},
+    {"dx": -1, "dy": 3, "delay_ms": 85},
+    {"dx": 1, "dy": 3, "delay_ms": 85},
+    {"dx": 0, "dy": 2, "delay_ms": 85}
+  ],
+  "R99": [
+    {"dx": 0, "dy": 2, "delay_ms": 60},
+    {"dx": -1, "dy": 2, "delay_ms": 60},
+    {"dx": 1, "dy": 2, "delay_ms": 60}
+  ],
+  "FLATLINE": [
+    {"dx": 0, "dy": 3, "delay_ms": 100},
+    {"dx": -2, "dy": 4, "delay_ms": 100},
+    {"dx": 2, "dy": 4, "delay_ms": 100},
+    {"dx": 0, "dy": 3, "delay_ms": 100}
+  ],
+  "HAVOC": [
+    {"dx": 0, "dy": 2, "delay_ms": 90},
+    {"dx": -1, "dy": 3, "delay_ms": 90},
+    {"dx": 0, "dy": 3, "delay_ms": 90},
+    {"dx": 1, "dy": 3, "delay_ms": 90}
+  ],
+  "HEMLOCK": [
+    {"dx": 0, "dy": 2, "delay_ms": 110},
+    {"dx": 0, "dy": 3, "delay_ms": 110}
+  ],
+  "VOLT": [
+    {"dx": 0, "dy": 2, "delay_ms": 75},
+    {"dx": -1, "dy": 2, "delay_ms": 75},
+    {"dx": 1, "dy": 2, "delay_ms": 75}
+  ],
+  "PROWLER": [
+    {"dx": 0, "dy": 2, "delay_ms": 70},
+    {"dx": 0, "dy": 3, "delay_ms": 70},
+    {"dx": -1, "dy": 3, "delay_ms": 70}
+  ],
+  "ALTERNATOR": [
+    {"dx": 0, "dy": 2, "delay_ms": 80},
+    {"dx": 1, "dy": 2, "delay_ms": 80},
+    {"dx": -1, "dy": 2, "delay_ms": 80}
+  ],
+  "DEVOTION": [
+    {"dx": 0, "dy": 2, "delay_ms": 95},
+    {"dx": -1, "dy": 3, "delay_ms": 95},
+    {"dx": 0, "dy": 4, "delay_ms": 95},
+    {"dx": 1, "dy": 4, "delay_ms": 95}
+  ],
+  "SPITFIRE": [
+    {"dx": 0, "dy": 2, "delay_ms": 105},
+    {"dx": -1, "dy": 3, "delay_ms": 105},
+    {"dx": 1, "dy": 3, "delay_ms": 105},
+    {"dx": 0, "dy": 2, "delay_ms": 105}
+  ],
+  "NEMESIS": [
+    {"dx": 0, "dy": 2, "delay_ms": 95},
+    {"dx": 0, "dy": 3, "delay_ms": 95},
+    {"dx": -1, "dy": 3, "delay_ms": 95}
+  ],
+  "LSTAR": [
+    {"dx": 0, "dy": 2, "delay_ms": 100},
+    {"dx": -1, "dy": 3, "delay_ms": 100},
+    {"dx": 1, "dy": 3, "delay_ms": 100}
+  ],
+  "RAMPAGE": [
+    {"dx": 0, "dy": 3, "delay_ms": 110},
+    {"dx": -2, "dy": 4, "delay_ms": 110},
+    {"dx": 2, "dy": 4, "delay_ms": 110}
+  ],
+  "CAR": [
+    {"dx": 0, "dy": 2, "delay_ms": 65},
+    {"dx": -1, "dy": 2, "delay_ms": 65},
+    {"dx": 1, "dy": 2, "delay_ms": 65}
+  ]
+}
